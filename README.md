@@ -15,7 +15,7 @@ Design engineer in Los Angeles. I design and build AI products end to end, and s
 ### Open source & tools
 
 - **[awesome-geo](https://github.com/deeflect/awesome-geo)** ([geo.deeflect.com](https://geo.deeflect.com)): Scored directory of 157 platforms for AI search visibility with weekly live crawler checks.
-- **[vibe-code-security-checklist](https://github.com/deeflect/vibe-code-security-checklist)** ([PyPI](https://pypi.org/project/vibe-code-security-checklist/) · [Shipmate](https://shipmate.agency)): Zero-dependency pre-launch security CLI for Cursor, Lovable, Bolt, Next.js, Supabase and Stripe apps.
+- **[ShipReady by Shipmate](https://github.com/deeflect/shipready)** ([npm](https://www.npmjs.com/package/@shipmate-agency/shipready) · [PyPI](https://pypi.org/project/vibe-code-security-checklist/) · [Shipmate](https://shipmate.agency)): Zero-dependency pre-launch security CLI and GitHub Action for Cursor, Lovable, Bolt, Next.js, Supabase and Stripe apps.
 - **[kdp-preflight-cli](https://github.com/deeflect/kdp-preflight-cli)** ([PyPI](https://pypi.org/project/kdp-preflight-cli/)): Zero-dependency PDF inspector and Amazon KDP cover/margin preflight CLI.
 - **[dee.ink](https://dee.ink)** ([repo](https://github.com/deeflect/dee-ink)): 31 small Rust CLI tools built for AI agents.
 - **[Wattlas](https://wattlas.io)** ([permit sources](https://github.com/deeflect/datacenter-permit-sources)): US pre-operational data center tracking backed by primary filings.
