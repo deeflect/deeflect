@@ -10,7 +10,7 @@ I'm Dee, a design engineer in Los Angeles. I design and build AI products and op
 
 ### Open source & tools
 
-- **[awesome-geo](https://github.com/deeflect/awesome-geo)** ([geo.deeflect.com](https://geo.deeflect.com)): Scored directory of 157 platforms for AI search visibility with weekly live crawler checks.
+- **[awesome-geo](https://github.com/deeflect/awesome-geo)** ([geo.deeflect.com](https://geo.deeflect.com) · [GEO Sprint](https://www.dee.agency/services/geo/?utm_source=github_profile&utm_medium=readme)): Scored directory of 158 platforms and 69 open-source repos for AI search visibility with weekly live crawler checks.
 - **[ShipReady by Shipmate](https://github.com/deeflect/shipready)** ([npm](https://www.npmjs.com/package/@shipmate-agency/shipready) · [PyPI](https://pypi.org/project/vibe-code-security-checklist/) · [Shipmate](https://shipmate.agency)): Zero-dependency pre-launch security CLI and GitHub Action for Cursor, Lovable, Bolt, Next.js, Supabase and Stripe apps.
 - **[kdp-preflight-cli](https://github.com/deeflect/kdp-preflight-cli)** ([PyPI](https://pypi.org/project/kdp-preflight-cli/)): Zero-dependency PDF inspector and Amazon KDP cover/margin preflight CLI.
 - **[dee.ink](https://dee.ink)** ([repo](https://github.com/deeflect/dee-ink)): 31 small Rust CLI tools built for AI agents.
